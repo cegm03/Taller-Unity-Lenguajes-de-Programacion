@@ -1,0 +1,4472 @@
+fileFormatVersion: 2
+guid: a7f9acc1f09cea040a9d89128fd3a270
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3156107029382681173
+    second: pngwing.com 1_0
+  - first:
+      213: -5230926065798253105
+    second: pngwing.com 1_1
+  - first:
+      213: 3509080028381794830
+    second: pngwing.com 1_2
+  - first:
+      213: -4935585011515988032
+    second: pngwing.com 1_3
+  - first:
+      213: -930651640074702357
+    second: pngwing.com 1_4
+  - first:
+      213: -7472802017675177236
+    second: pngwing.com 1_5
+  - first:
+      213: -701141175358445620
+    second: pngwing.com 1_6
+  - first:
+      213: 1529568106841277103
+    second: pngwing.com 1_7
+  - first:
+      213: -59031495955865457
+    second: pngwing.com 1_8
+  - first:
+      213: 2604381949969014107
+    second: pngwing.com 1_9
+  - first:
+      213: 1005292613796195127
+    second: pngwing.com 1_10
+  - first:
+      213: -5022138524832780780
+    second: pngwing.com 1_11
+  - first:
+      213: 6049610803301674895
+    second: pngwing.com 1_12
+  - first:
+      213: 5406373919606727629
+    second: pngwing.com 1_13
+  - first:
+      213: 3017042959016981774
+    second: pngwing.com 1_14
+  - first:
+      213: -7234258430828090254
+    second: pngwing.com 1_15
+  - first:
+      213: 4335401044825794102
+    second: pngwing.com 1_16
+  - first:
+      213: 4669231850738932950
+    second: pngwing.com 1_17
+  - first:
+      213: 7886799892406654883
+    second: pngwing.com 1_18
+  - first:
+      213: 1986780903454349249
+    second: pngwing.com 1_19
+  - first:
+      213: -8940641661887218159
+    second: pngwing.com 1_20
+  - first:
+      213: 6047904909861284678
+    second: pngwing.com 1_21
+  - first:
+      213: -110834250020071181
+    second: pngwing.com 1_22
+  - first:
+      213: -723005115527558353
+    second: pngwing.com 1_23
+  - first:
+      213: -7161243347071236488
+    second: pngwing.com 1_24
+  - first:
+      213: -7887585775002663547
+    second: pngwing.com 1_25
+  - first:
+      213: -3169554797052853293
+    second: pngwing.com 1_26
+  - first:
+      213: -8355282069799004104
+    second: pngwing.com 1_27
+  - first:
+      213: -1162326995306280181
+    second: pngwing.com 1_28
+  - first:
+      213: -6773108408146429552
+    second: pngwing.com 1_29
+  - first:
+      213: 8157495257668095454
+    second: pngwing.com 1_30
+  - first:
+      213: 4417865745756856180
+    second: pngwing.com 1_31
+  - first:
+      213: -7744579798382247361
+    second: pngwing.com 1_32
+  - first:
+      213: 9185262983096748454
+    second: pngwing.com 1_33
+  - first:
+      213: -5885346505155568615
+    second: pngwing.com 1_34
+  - first:
+      213: -4904688491315956427
+    second: pngwing.com 1_35
+  - first:
+      213: 1821847770753268624
+    second: pngwing.com 1_36
+  - first:
+      213: -5655163884375155841
+    second: pngwing.com 1_37
+  - first:
+      213: 7470384441121086136
+    second: pngwing.com 1_38
+  - first:
+      213: -2469290822052993476
+    second: pngwing.com 1_39
+  - first:
+      213: 6111927137203706411
+    second: pngwing.com 1_40
+  - first:
+      213: 6927826747788239795
+    second: pngwing.com 1_41
+  - first:
+      213: -490661524356673039
+    second: pngwing.com 1_42
+  - first:
+      213: -7937367211344054530
+    second: pngwing.com 1_43
+  - first:
+      213: 580142076890777547
+    second: pngwing.com 1_44
+  - first:
+      213: -7619329362935367460
+    second: pngwing.com 1_45
+  - first:
+      213: -1083896260090641987
+    second: pngwing.com 1_46
+  - first:
+      213: 4315914871808600432
+    second: pngwing.com 1_47
+  - first:
+      213: -6137963411794463806
+    second: pngwing.com 1_48
+  - first:
+      213: -5304206999772811762
+    second: pngwing.com 1_49
+  - first:
+      213: 4403524638874451565
+    second: pngwing.com 1_50
+  - first:
+      213: 2206720282124821566
+    second: pngwing.com 1_51
+  - first:
+      213: 8829217381074027861
+    second: pngwing.com 1_52
+  - first:
+      213: -1099729133454957218
+    second: pngwing.com 1_53
+  - first:
+      213: 8554518718807105991
+    second: pngwing.com 1_54
+  - first:
+      213: 125304182534180828
+    second: pngwing.com 1_55
+  - first:
+      213: -4847944164366958467
+    second: pngwing.com 1_56
+  - first:
+      213: 4933405543007668314
+    second: pngwing.com 1_57
+  - first:
+      213: 5533164001271509236
+    second: pngwing.com 1_58
+  - first:
+      213: 5582716424772052136
+    second: pngwing.com 1_59
+  - first:
+      213: -5240533824161906940
+    second: pngwing.com 1_60
+  - first:
+      213: -2785613785975899263
+    second: pngwing.com 1_61
+  - first:
+      213: 5903165974409796741
+    second: pngwing.com 1_62
+  - first:
+      213: -8398745987815746507
+    second: pngwing.com 1_63
+  - first:
+      213: 7259186194623088508
+    second: pngwing.com 1_64
+  - first:
+      213: 1435726556057033673
+    second: pngwing.com 1_65
+  - first:
+      213: -6078986254324897284
+    second: pngwing.com 1_66
+  - first:
+      213: -6002610288572344149
+    second: pngwing.com 1_67
+  - first:
+      213: 4043816950757868177
+    second: pngwing.com 1_68
+  - first:
+      213: 8247368931808268539
+    second: pngwing.com 1_69
+  - first:
+      213: 2824470304180437767
+    second: pngwing.com 1_70
+  - first:
+      213: -1215903500588908625
+    second: pngwing.com 1_71
+  - first:
+      213: -8269132481526033327
+    second: pngwing.com 1_72
+  - first:
+      213: -5618607445613952698
+    second: pngwing.com 1_73
+  - first:
+      213: 7914309194570004234
+    second: pngwing.com 1_74
+  - first:
+      213: 4426689622859025077
+    second: pngwing.com 1_75
+  - first:
+      213: 8066277815147493509
+    second: pngwing.com 1_76
+  - first:
+      213: -2178935081364706803
+    second: pngwing.com 1_77
+  - first:
+      213: 7249419696977615838
+    second: pngwing.com 1_78
+  - first:
+      213: -840661359205853496
+    second: pngwing.com 1_79
+  - first:
+      213: -4658782885407971555
+    second: pngwing.com 1_80
+  - first:
+      213: -2877183970773092481
+    second: pngwing.com 1_81
+  - first:
+      213: -5855989025840737363
+    second: pngwing.com 1_82
+  - first:
+      213: 5257688269278342298
+    second: pngwing.com 1_83
+  - first:
+      213: 4349321977127096405
+    second: pngwing.com 1_84
+  - first:
+      213: 2432446264496727486
+    second: pngwing.com 1_85
+  - first:
+      213: -8562785864091779933
+    second: pngwing.com 1_86
+  - first:
+      213: -6118962545465491973
+    second: pngwing.com 1_87
+  - first:
+      213: -4676983932532350080
+    second: pngwing.com 1_88
+  - first:
+      213: -7840651614129479026
+    second: pngwing.com 1_89
+  - first:
+      213: -5018140086990057539
+    second: pngwing.com 1_90
+  - first:
+      213: 2604209115755943123
+    second: pngwing.com 1_91
+  - first:
+      213: 748971048741332285
+    second: pngwing.com 1_92
+  - first:
+      213: 1651616969723406709
+    second: pngwing.com 1_93
+  - first:
+      213: -1581142355193787856
+    second: pngwing.com 1_94
+  - first:
+      213: 7181650382661911079
+    second: pngwing.com 1_95
+  - first:
+      213: 1333989754820728541
+    second: pngwing.com 1_96
+  - first:
+      213: -8405135381720084848
+    second: pngwing.com 1_97
+  - first:
+      213: -2833286745798910447
+    second: pngwing.com 1_98
+  - first:
+      213: -8847855889668093632
+    second: pngwing.com 1_99
+  - first:
+      213: 7609182180524172384
+    second: pngwing.com 1_100
+  - first:
+      213: -3466374349628827486
+    second: pngwing.com 1_101
+  - first:
+      213: -2285661883245477016
+    second: pngwing.com 1_102
+  - first:
+      213: 4008957692596895739
+    second: pngwing.com 1_103
+  - first:
+      213: -1090585342713318908
+    second: pngwing.com 1_104
+  - first:
+      213: 7122678966449285367
+    second: pngwing.com 1_105
+  - first:
+      213: 1453257839211297609
+    second: pngwing.com 1_106
+  - first:
+      213: -7448147093642701293
+    second: pngwing.com 1_107
+  - first:
+      213: 2205393118082112097
+    second: pngwing.com 1_108
+  - first:
+      213: -5538408624657262056
+    second: pngwing.com 1_109
+  - first:
+      213: -6402566461078739086
+    second: pngwing.com 1_110
+  - first:
+      213: -2669720934484415261
+    second: pngwing.com 1_111
+  - first:
+      213: 87011602625501165
+    second: pngwing.com 1_112
+  - first:
+      213: 5516798906750320734
+    second: pngwing.com 1_113
+  - first:
+      213: 7919602089001827020
+    second: pngwing.com 1_114
+  - first:
+      213: -3209282658344587396
+    second: pngwing.com 1_115
+  - first:
+      213: -4225526999264748873
+    second: pngwing.com 1_116
+  - first:
+      213: -7081773232395220457
+    second: pngwing.com 1_117
+  - first:
+      213: 7138286338718217175
+    second: pngwing.com 1_118
+  - first:
+      213: -7555247383534029279
+    second: pngwing.com 1_119
+  - first:
+      213: -9116906294239518653
+    second: pngwing.com 1_120
+  - first:
+      213: 1777499065120850210
+    second: pngwing.com 1_121
+  - first:
+      213: 907284895203411912
+    second: pngwing.com 1_122
+  - first:
+      213: 415392746986212464
+    second: pngwing.com 1_123
+  - first:
+      213: -5668144756123401684
+    second: pngwing.com 1_124
+  - first:
+      213: 6439048951634210150
+    second: pngwing.com 1_125
+  - first:
+      213: -1216868444729487078
+    second: pngwing.com 1_126
+  - first:
+      213: -4266567724383723586
+    second: pngwing.com 1_127
+  - first:
+      213: 2388737371130089632
+    second: pngwing.com 1_128
+  - first:
+      213: -1008665597142528269
+    second: pngwing.com 1_129
+  - first:
+      213: -4179019710121574248
+    second: pngwing.com 1_130
+  - first:
+      213: 7709086259893329971
+    second: pngwing.com 1_131
+  - first:
+      213: -5373458152510571186
+    second: pngwing.com 1_132
+  - first:
+      213: 5106555752407471278
+    second: pngwing.com 1_133
+  - first:
+      213: 6723697070402093859
+    second: pngwing.com 1_134
+  - first:
+      213: -6240352772921661245
+    second: pngwing.com 1_135
+  - first:
+      213: 1197935763449600527
+    second: pngwing.com 1_136
+  - first:
+      213: -4815724467031837819
+    second: pngwing.com 1_137
+  - first:
+      213: 920153144200757089
+    second: pngwing.com 1_138
+  - first:
+      213: -6054691479066343624
+    second: pngwing.com 1_139
+  - first:
+      213: -8805853768209615894
+    second: pngwing.com 1_140
+  - first:
+      213: 1001921020983415356
+    second: pngwing.com 1_141
+  - first:
+      213: 6785756610529022200
+    second: pngwing.com 1_142
+  - first:
+      213: -541263367237717219
+    second: pngwing.com 1_143
+  - first:
+      213: 6954096419009032230
+    second: pngwing.com 1_144
+  - first:
+      213: -1994445085175345539
+    second: pngwing.com 1_145
+  - first:
+      213: 870409403057224911
+    second: pngwing.com 1_146
+  - first:
+      213: 5463789132912155665
+    second: pngwing.com 1_147
+  - first:
+      213: -8174731390775371191
+    second: pngwing.com 1_148
+  - first:
+      213: -105046588334107716
+    second: pngwing.com 1_149
+  - first:
+      213: -3584117484790004964
+    second: pngwing.com 1_150
+  - first:
+      213: -4170222695962777311
+    second: pngwing.com 1_151
+  - first:
+      213: 3631023356608056266
+    second: pngwing.com 1_152
+  - first:
+      213: 4100016080942156986
+    second: pngwing.com 1_153
+  - first:
+      213: -4325577584196531475
+    second: pngwing.com 1_154
+  - first:
+      213: -6983784475634076798
+    second: pngwing.com 1_155
+  - first:
+      213: -6234806136496125485
+    second: pngwing.com 1_156
+  - first:
+      213: -7161650723373653639
+    second: pngwing.com 1_157
+  - first:
+      213: -7685361561580450730
+    second: pngwing.com 1_158
+  - first:
+      213: 6413561594225589798
+    second: pngwing.com 1_159
+  - first:
+      213: 17720886627163365
+    second: pngwing.com 1_160
+  - first:
+      213: 8286261955231699524
+    second: pngwing.com 1_161
+  - first:
+      213: 4505828394092548718
+    second: pngwing.com 1_162
+  - first:
+      213: 247406465448536349
+    second: pngwing.com 1_163
+  - first:
+      213: 3079038365451060567
+    second: pngwing.com 1_164
+  - first:
+      213: -3554459817764099476
+    second: pngwing.com 1_165
+  - first:
+      213: -9151753803962696121
+    second: pngwing.com 1_166
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngwing.com 1_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 791
+        width: 442
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552d7771f9ebccb20800000000000000
+      internalID: 3156107029382681173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_1
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 767
+        width: 114
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc573c135740867b0800000000000000
+      internalID: -5230926065798253105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_2
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 767
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e025d14a1b1c2b030800000000000000
+      internalID: 3509080028381794830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 113
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7e8d5f497418bb0800000000000000
+      internalID: -4935585011515988032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_4
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 711
+        width: 130
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be176bf9349a513f0800000000000000
+      internalID: -930651640074702357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_5
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 735
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce216a358264b4890800000000000000
+      internalID: -7472802017675177236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_6
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 721
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc72c59d0db0546f0800000000000000
+      internalID: -701141175358445620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 751
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa28a04d61e1a3510800000000000000
+      internalID: 1529568106841277103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_8
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 751
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80adfcca274e2ff0800000000000000
+      internalID: -59031495955865457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 751
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d975bb59f942420800000000000000
+      internalID: 2604381949969014107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_10
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 751
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b65a45e4483fd00800000000000000
+      internalID: 1005292613796195127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_11
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 751
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ea98ebe97cd4ab0800000000000000
+      internalID: -5022138524832780780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_12
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 751
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f692039f884f350800000000000000
+      internalID: 6049610803301674895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_13
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 751
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc368198f6c470b40800000000000000
+      internalID: 5406373919606727629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_14
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 752
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05fc441690bed920800000000000000
+      internalID: 3017042959016981774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_15
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 751
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ced113940ca9b90800000000000000
+      internalID: -7234258430828090254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_16
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 719
+        width: 114
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636e2b3c7407a2c30800000000000000
+      internalID: 4335401044825794102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_17
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 695
+        width: 58
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dcdb3d21a17cc040800000000000000
+      internalID: 4669231850738932950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_18
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 751
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7dc7157ba837d60800000000000000
+      internalID: 7886799892406654883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 655
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c71dec84b6729b10800000000000000
+      internalID: 1986780903454349249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e772f27c57ce380800000000000000
+      internalID: -8940641661887218159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_21
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 711
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b6f9be8797ee350800000000000000
+      internalID: 6047904909861284678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_22
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 728
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f85b9a36dc367ef0800000000000000
+      internalID: -110834250020071181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_23
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 735
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b80369dae57f5f0800000000000000
+      internalID: -723005115527558353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_24
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 735
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87680b32e172e9c90800000000000000
+      internalID: -7161243347071236488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_25
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 728
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585ca81278aa98290800000000000000
+      internalID: -7887585775002663547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_26
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 729
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3878184ba7304d0800000000000000
+      internalID: -3169554797052853293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_27
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 729
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8389077c9331c0c80800000000000000
+      internalID: -8355282069799004104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_28
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 729
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b0ceb81c59edfe0800000000000000
+      internalID: -1162326995306280181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_29
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 729
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099783bc9c51102a0800000000000000
+      internalID: -6773108408146429552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 729
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd8d3277be353170800000000000000
+      internalID: 8157495257668095454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_31
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 729
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f14392d796f4d30800000000000000
+      internalID: 4417865745756856180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_32
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 729
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3282c6b4b9b58490800000000000000
+      internalID: -7744579798382247361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_33
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 729
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9c60c740c987f70800000000000000
+      internalID: 9185262983096748454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_34
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 728
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c9d14198c035ea0800000000000000
+      internalID: -5885346505155568615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_35
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 728
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5357a25adcb0febb0800000000000000
+      internalID: -4904688491315956427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_36
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 655
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bf59a15e0884910800000000000000
+      internalID: 1821847770753268624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_37
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 655
+        width: 34
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b5335d862d481b0800000000000000
+      internalID: -5655163884375155841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_38
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 719
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba90a4c1132ca760800000000000000
+      internalID: 7470384441121086136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_39
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 695
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36266884115bbdd0800000000000000
+      internalID: -2469290822052993476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_40
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 705
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ad812595de1d450800000000000000
+      internalID: 6111927137203706411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_41
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 720
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b32e5fc8b5942060800000000000000
+      internalID: 6927826747788239795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_42
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 720
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1d4c771f1d039f0800000000000000
+      internalID: -490661524356673039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_43
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 719
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef63104439ec8d190800000000000000
+      internalID: -7937367211344054530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_44
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 712
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7055c25241d0800800000000000000
+      internalID: 580142076890777547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_45
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 712
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8b8873054b24690800000000000000
+      internalID: -7619329362935367460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 720
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db14ceb181a35f0f0800000000000000
+      internalID: -1083896260090641987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_47
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 720
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0792afe85b535eb30800000000000000
+      internalID: 4315914871808600432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_48
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 719
+        width: 57
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c375ab1cc291daa0800000000000000
+      internalID: -6137963411794463806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_49
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 713
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea66b26dba366b0800000000000000
+      internalID: -5304206999772811762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_50
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 713
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ebac304567c1d30800000000000000
+      internalID: 4403524638874451565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_51
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 671
+        width: 66
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3423b6a768df9e10800000000000000
+      internalID: 2206720282124821566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_52
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 720
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5554f9bcd6ea78a70800000000000000
+      internalID: 8829217381074027861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 559
+        width: 337
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55e4430e2afcb0f0800000000000000
+      internalID: -1099729133454957218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_54
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 689
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c16de27371c7b670800000000000000
+      internalID: 8554518718807105991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_55
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf02d87d7b2db100800000000000000
+      internalID: 125304182534180828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_56
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70caffc774a8bcb0800000000000000
+      internalID: -4847944164366958467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_57
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584aebf33af67440800000000000000
+      internalID: 4933405543007668314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_58
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f074cbd75fb9cc40800000000000000
+      internalID: 5533164001271509236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_59
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 689
+        width: 57
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4e644820bc97d40800000000000000
+      internalID: 5582716424772052136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_60
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ff861a042e547b0800000000000000
+      internalID: -5240533824161906940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_61
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 713
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bb97d35038759d0800000000000000
+      internalID: -2785613785975899263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_62
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 713
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c5eda6d224ce150800000000000000
+      internalID: 5903165974409796741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_63
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 713
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5345185c509a17b80800000000000000
+      internalID: -8398745987815746507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_64
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 647
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77cde8126fcdb460800000000000000
+      internalID: 7259186194623088508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_65
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 663
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbdf5822b9bce310800000000000000
+      internalID: 1435726556057033673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_66
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 688
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf96b74a53a13aba0800000000000000
+      internalID: -6078986254324897284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_67
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 689
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba85a88eeb172bca0800000000000000
+      internalID: -6002610288572344149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_68
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19240a677168e1830800000000000000
+      internalID: 4043816950757868177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_69
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 704
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf05608d85a847270800000000000000
+      internalID: 8247368931808268539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_70
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 689
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7038057e6c8823720800000000000000
+      internalID: 2824470304180437767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_71
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 536
+        width: 226
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf7e36553e302fe0800000000000000
+      internalID: -1215903500588908625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_72
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 655
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1541ffdd1d32e3d80800000000000000
+      internalID: -8269132481526033327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_73
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 671
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641c0dffb42b602b0800000000000000
+      internalID: -5618607445613952698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_74
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 681
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07f3f8d74645dd60800000000000000
+      internalID: 7914309194570004234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_75
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 688
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba8b6522c2ce6d30800000000000000
+      internalID: 4426689622859025077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_76
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 680
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588fa779fec21ff60800000000000000
+      internalID: 8066277815147493509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_77
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 671
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aae96861ed2c1e0800000000000000
+      internalID: -2178935081364706803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_78
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 688
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb121a2ecc1b9460800000000000000
+      internalID: 7249419696977615838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_79
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 688
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c65324a2fe5554f0800000000000000
+      internalID: -840661359205853496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_80
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 681
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a69526ada85fb0800000000000000
+      internalID: -4658782885407971555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_81
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 672
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f773f9c2c603218d0800000000000000
+      internalID: -2877183970773092481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_82
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 663
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da35d22e1095bbea0800000000000000
+      internalID: -5855989025840737363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_83
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 673
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ce21edf9f07f840800000000000000
+      internalID: 5257688269278342298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_84
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 673
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550d5746b45eb5c30800000000000000
+      internalID: 4349321977127096405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_85
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5ad8a6df8c1c120800000000000000
+      internalID: 2432446264496727486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_86
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acb21bcf9fda2980800000000000000
+      internalID: -8562785864091779933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_87
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 665
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdfb9b0cf3151ba0800000000000000
+      internalID: -6118962545465491973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_88
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 543
+        width: 66
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0832331a4e3081fb0800000000000000
+      internalID: -4676983932532350080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_89
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 649
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82283406e8603390800000000000000
+      internalID: -7840651614129479026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_90
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 648
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf4fc99d2cfb5ab0800000000000000
+      internalID: -5018140086990057539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_91
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 647
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d49771a462042420800000000000000
+      internalID: 2604209115755943123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_92
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 594
+        width: 34
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35674b5331e46a00800000000000000
+      internalID: 748971048741332285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_93
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 631
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579ee5122e8bbe610800000000000000
+      internalID: 1651616969723406709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_94
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 647
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a895bb767ae0ae0800000000000000
+      internalID: -1581142355193787856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_95
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 647
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7228c9719f85aa360800000000000000
+      internalID: 7181650382661911079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_96
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 543
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6991e3d98438210800000000000000
+      internalID: 1333989754820728541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_97
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 617
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ec18317e5fa5b80800000000000000
+      internalID: -8405135381720084848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_98
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 463
+        width: 114
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e55d157b42ea8d0800000000000000
+      internalID: -2833286745798910447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_99
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 543
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0494c7042f9163580800000000000000
+      internalID: -8847855889668093632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_100
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 575
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0642065c0ee399960800000000000000
+      internalID: 7609182180524172384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 431
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a819d705e6f4efc0800000000000000
+      internalID: -3466374349628827486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_102
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 431
+        width: 66
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863c08c80a2b740e0800000000000000
+      internalID: -2285661883245477016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_103
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 479
+        width: 138
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffbec2f7cda2a730800000000000000
+      internalID: 4008957692596895739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_104
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 511
+        width: 66
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4023352b8667dd0f0800000000000000
+      internalID: -1090585342713318908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_105
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 415
+        width: 98
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f82b5c48c6d8d260800000000000000
+      internalID: 7122678966449285367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_106
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 495
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bbd391e420b2410800000000000000
+      internalID: 1453257839211297609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_107
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 479
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31691982eadd2a890800000000000000
+      internalID: -7448147093642701293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_108
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 511
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a10613b512b9e10800000000000000
+      internalID: 2205393118082112097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_109
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 383
+        width: 130
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a185a13be9323b0800000000000000
+      internalID: -5538408624657262056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_110
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 447
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2776294d9b38527a0800000000000000
+      internalID: -6402566461078739086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_111
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 383
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ece1a274fe33fad0800000000000000
+      internalID: -2669720934484415261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_112
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 415
+        width: 142
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de794d17790253100800000000000000
+      internalID: 87011602625501165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_113
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 415
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50cd1e506b9f8c40800000000000000
+      internalID: 5516798906750320734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_114
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 415
+        width: 194
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca356dd32418ed60800000000000000
+      internalID: 7919602089001827020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_115
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 431
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fac8dfc665673d0800000000000000
+      internalID: -3209282658344587396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba900cf499eb55c0800000000000000
+      internalID: -4225526999264748873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_117
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 351
+        width: 142
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a863714cc78bd90800000000000000
+      internalID: -7081773232395220457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_118
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 351
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3b254da99401360800000000000000
+      internalID: 7138286338718217175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_119
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 303
+        width: 322
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126314ab88e562790800000000000000
+      internalID: -7555247383534029279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_120
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 367
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340a451670e3a7180800000000000000
+      internalID: -9116906294239518653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_121
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 367
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2210e1d6bf1faa810800000000000000
+      internalID: 1777499065120850210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_122
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 335
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c74da02ec2579c00800000000000000
+      internalID: 907284895203411912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_123
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 287
+        width: 142
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c0366a085c3c500800000000000000
+      internalID: 415392746986212464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_124
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 287
+        width: 138
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2285cb1064b651b0800000000000000
+      internalID: -5668144756123401684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_125
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 287
+        width: 130
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d228de7e81c5950800000000000000
+      internalID: 6439048951634210150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_126
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 319
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a115485c890dc1fe0800000000000000
+      internalID: -1216868444729487078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_127
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 223
+        width: 322
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf16f9824b1ac4c0800000000000000
+      internalID: -4266567724383723586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_128
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 287
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0d8e3abff762120800000000000000
+      internalID: 2388737371130089632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_129
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 279
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe8929cbff7002f0800000000000000
+      internalID: -1008665597142528269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_130
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 159
+        width: 114
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89009dc07b32106c0800000000000000
+      internalID: -4179019710121574248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_131
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 257
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33069cfdb1d2cfa60800000000000000
+      internalID: 7709086259893329971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_132
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 223
+        width: 130
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d3e24b744ad65b0800000000000000
+      internalID: -5373458152510571186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_133
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 223
+        width: 138
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea499ffa6612ed640800000000000000
+      internalID: 5106555752407471278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_134
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 239
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c6a2acde5f4d50800000000000000
+      internalID: 6723697070402093859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_135
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 262
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c861e04730d569a0800000000000000
+      internalID: -6240352772921661245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_136
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 246
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a562cda3cef9010800000000000000
+      internalID: 1197935763449600527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_137
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 159
+        width: 130
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583f86eac1c1b2db0800000000000000
+      internalID: -4815724467031837819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_138
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 159
+        width: 138
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f7b03d86a05cc00800000000000000
+      internalID: 920153144200757089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_139
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 15
+        width: 322
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8378aadcd2a69fba0800000000000000
+      internalID: -6054691479066343624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_140
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 183
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3b4d937a25bc580800000000000000
+      internalID: -8805853768209615894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_141
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 207
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3296b43cd987ed00800000000000000
+      internalID: 1001921020983415356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_142
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 207
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f057de4fa9db2e50800000000000000
+      internalID: 6785756610529022200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_143
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 159
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d133dd1d5db0d78f0800000000000000
+      internalID: -541263367237717219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_144
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 207
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62079d449d9e18060800000000000000
+      internalID: 6954096419009032230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_145
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 207
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e891613ce4254e0800000000000000
+      internalID: -1994445085175345539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_146
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 111
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccb26e8db0541c00800000000000000
+      internalID: 870409403057224911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_147
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 151
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c5eda944743db40800000000000000
+      internalID: 5463789132912155665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_148
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 167
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a59969c158d8e80800000000000000
+      internalID: -8174731390775371191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_149
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 95
+        width: 130
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb39a793facca8ef0800000000000000
+      internalID: -105046588334107716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_150
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 95
+        width: 130
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1343d51328a24ec0800000000000000
+      internalID: -3584117484790004964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_151
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 127
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129edd48d846026c0800000000000000
+      internalID: -4170222695962777311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_152
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 111
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb05cd318cf36230800000000000000
+      internalID: 3631023356608056266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_153
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 79
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc42fd17ee26e830800000000000000
+      internalID: 4100016080942156986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_154
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 31
+        width: 130
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deac295ea1678f3c0800000000000000
+      internalID: -4325577584196531475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_155
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28371f5650d941f90800000000000000
+      internalID: -6983784475634076798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_156
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d909be2ad48979a0800000000000000
+      internalID: -6234806136496125485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_157
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 87
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971e4e37c94bc9c90800000000000000
+      internalID: -7161650723373653639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_158
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 87
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c4e87e06c185590800000000000000
+      internalID: -7685361561580450730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_159
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 63
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e77e81a4c810950800000000000000
+      internalID: 6413561594225589798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_160
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 63
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec54807d05fe3000800000000000000
+      internalID: 17720886627163365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_161
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 0
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4425b658857bef270800000000000000
+      internalID: 8286261955231699524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_162
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 74
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6251c03d0be78e30800000000000000
+      internalID: 4505828394092548718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_163
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 0
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19e1389ed6fe6300800000000000000
+      internalID: 247406465448536349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_164
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 15
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75582867411faba20800000000000000
+      internalID: 3079038365451060567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_165
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 0
+        width: 98
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a65c9c0a50caec0800000000000000
+      internalID: -3554459817764099476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngwing.com 1_166
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 15
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e39f247607ef080800000000000000
+      internalID: -9151753803962696121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngwing.com 1_0: 3156107029382681173
+      pngwing.com 1_1: -5230926065798253105
+      pngwing.com 1_10: 1005292613796195127
+      pngwing.com 1_100: 7609182180524172384
+      pngwing.com 1_101: -3466374349628827486
+      pngwing.com 1_102: -2285661883245477016
+      pngwing.com 1_103: 4008957692596895739
+      pngwing.com 1_104: -1090585342713318908
+      pngwing.com 1_105: 7122678966449285367
+      pngwing.com 1_106: 1453257839211297609
+      pngwing.com 1_107: -7448147093642701293
+      pngwing.com 1_108: 2205393118082112097
+      pngwing.com 1_109: -5538408624657262056
+      pngwing.com 1_11: -5022138524832780780
+      pngwing.com 1_110: -6402566461078739086
+      pngwing.com 1_111: -2669720934484415261
+      pngwing.com 1_112: 87011602625501165
+      pngwing.com 1_113: 5516798906750320734
+      pngwing.com 1_114: 7919602089001827020
+      pngwing.com 1_115: -3209282658344587396
+      pngwing.com 1_116: -4225526999264748873
+      pngwing.com 1_117: -7081773232395220457
+      pngwing.com 1_118: 7138286338718217175
+      pngwing.com 1_119: -7555247383534029279
+      pngwing.com 1_12: 6049610803301674895
+      pngwing.com 1_120: -9116906294239518653
+      pngwing.com 1_121: 1777499065120850210
+      pngwing.com 1_122: 907284895203411912
+      pngwing.com 1_123: 415392746986212464
+      pngwing.com 1_124: -5668144756123401684
+      pngwing.com 1_125: 6439048951634210150
+      pngwing.com 1_126: -1216868444729487078
+      pngwing.com 1_127: -4266567724383723586
+      pngwing.com 1_128: 2388737371130089632
+      pngwing.com 1_129: -1008665597142528269
+      pngwing.com 1_13: 5406373919606727629
+      pngwing.com 1_130: -4179019710121574248
+      pngwing.com 1_131: 7709086259893329971
+      pngwing.com 1_132: -5373458152510571186
+      pngwing.com 1_133: 5106555752407471278
+      pngwing.com 1_134: 6723697070402093859
+      pngwing.com 1_135: -6240352772921661245
+      pngwing.com 1_136: 1197935763449600527
+      pngwing.com 1_137: -4815724467031837819
+      pngwing.com 1_138: 920153144200757089
+      pngwing.com 1_139: -6054691479066343624
+      pngwing.com 1_14: 3017042959016981774
+      pngwing.com 1_140: -8805853768209615894
+      pngwing.com 1_141: 1001921020983415356
+      pngwing.com 1_142: 6785756610529022200
+      pngwing.com 1_143: -541263367237717219
+      pngwing.com 1_144: 6954096419009032230
+      pngwing.com 1_145: -1994445085175345539
+      pngwing.com 1_146: 870409403057224911
+      pngwing.com 1_147: 5463789132912155665
+      pngwing.com 1_148: -8174731390775371191
+      pngwing.com 1_149: -105046588334107716
+      pngwing.com 1_15: -7234258430828090254
+      pngwing.com 1_150: -3584117484790004964
+      pngwing.com 1_151: -4170222695962777311
+      pngwing.com 1_152: 3631023356608056266
+      pngwing.com 1_153: 4100016080942156986
+      pngwing.com 1_154: -4325577584196531475
+      pngwing.com 1_155: -6983784475634076798
+      pngwing.com 1_156: -6234806136496125485
+      pngwing.com 1_157: -7161650723373653639
+      pngwing.com 1_158: -7685361561580450730
+      pngwing.com 1_159: 6413561594225589798
+      pngwing.com 1_16: 4335401044825794102
+      pngwing.com 1_160: 17720886627163365
+      pngwing.com 1_161: 8286261955231699524
+      pngwing.com 1_162: 4505828394092548718
+      pngwing.com 1_163: 247406465448536349
+      pngwing.com 1_164: 3079038365451060567
+      pngwing.com 1_165: -3554459817764099476
+      pngwing.com 1_166: -9151753803962696121
+      pngwing.com 1_17: 4669231850738932950
+      pngwing.com 1_18: 7886799892406654883
+      pngwing.com 1_19: 1986780903454349249
+      pngwing.com 1_2: 3509080028381794830
+      pngwing.com 1_20: -8940641661887218159
+      pngwing.com 1_21: 6047904909861284678
+      pngwing.com 1_22: -110834250020071181
+      pngwing.com 1_23: -723005115527558353
+      pngwing.com 1_24: -7161243347071236488
+      pngwing.com 1_25: -7887585775002663547
+      pngwing.com 1_26: -3169554797052853293
+      pngwing.com 1_27: -8355282069799004104
+      pngwing.com 1_28: -1162326995306280181
+      pngwing.com 1_29: -6773108408146429552
+      pngwing.com 1_3: -4935585011515988032
+      pngwing.com 1_30: 8157495257668095454
+      pngwing.com 1_31: 4417865745756856180
+      pngwing.com 1_32: -7744579798382247361
+      pngwing.com 1_33: 9185262983096748454
+      pngwing.com 1_34: -5885346505155568615
+      pngwing.com 1_35: -4904688491315956427
+      pngwing.com 1_36: 1821847770753268624
+      pngwing.com 1_37: -5655163884375155841
+      pngwing.com 1_38: 7470384441121086136
+      pngwing.com 1_39: -2469290822052993476
+      pngwing.com 1_4: -930651640074702357
+      pngwing.com 1_40: 6111927137203706411
+      pngwing.com 1_41: 6927826747788239795
+      pngwing.com 1_42: -490661524356673039
+      pngwing.com 1_43: -7937367211344054530
+      pngwing.com 1_44: 580142076890777547
+      pngwing.com 1_45: -7619329362935367460
+      pngwing.com 1_46: -1083896260090641987
+      pngwing.com 1_47: 4315914871808600432
+      pngwing.com 1_48: -6137963411794463806
+      pngwing.com 1_49: -5304206999772811762
+      pngwing.com 1_5: -7472802017675177236
+      pngwing.com 1_50: 4403524638874451565
+      pngwing.com 1_51: 2206720282124821566
+      pngwing.com 1_52: 8829217381074027861
+      pngwing.com 1_53: -1099729133454957218
+      pngwing.com 1_54: 8554518718807105991
+      pngwing.com 1_55: 125304182534180828
+      pngwing.com 1_56: -4847944164366958467
+      pngwing.com 1_57: 4933405543007668314
+      pngwing.com 1_58: 5533164001271509236
+      pngwing.com 1_59: 5582716424772052136
+      pngwing.com 1_6: -701141175358445620
+      pngwing.com 1_60: -5240533824161906940
+      pngwing.com 1_61: -2785613785975899263
+      pngwing.com 1_62: 5903165974409796741
+      pngwing.com 1_63: -8398745987815746507
+      pngwing.com 1_64: 7259186194623088508
+      pngwing.com 1_65: 1435726556057033673
+      pngwing.com 1_66: -6078986254324897284
+      pngwing.com 1_67: -6002610288572344149
+      pngwing.com 1_68: 4043816950757868177
+      pngwing.com 1_69: 8247368931808268539
+      pngwing.com 1_7: 1529568106841277103
+      pngwing.com 1_70: 2824470304180437767
+      pngwing.com 1_71: -1215903500588908625
+      pngwing.com 1_72: -8269132481526033327
+      pngwing.com 1_73: -5618607445613952698
+      pngwing.com 1_74: 7914309194570004234
+      pngwing.com 1_75: 4426689622859025077
+      pngwing.com 1_76: 8066277815147493509
+      pngwing.com 1_77: -2178935081364706803
+      pngwing.com 1_78: 7249419696977615838
+      pngwing.com 1_79: -840661359205853496
+      pngwing.com 1_8: -59031495955865457
+      pngwing.com 1_80: -4658782885407971555
+      pngwing.com 1_81: -2877183970773092481
+      pngwing.com 1_82: -5855989025840737363
+      pngwing.com 1_83: 5257688269278342298
+      pngwing.com 1_84: 4349321977127096405
+      pngwing.com 1_85: 2432446264496727486
+      pngwing.com 1_86: -8562785864091779933
+      pngwing.com 1_87: -6118962545465491973
+      pngwing.com 1_88: -4676983932532350080
+      pngwing.com 1_89: -7840651614129479026
+      pngwing.com 1_9: 2604381949969014107
+      pngwing.com 1_90: -5018140086990057539
+      pngwing.com 1_91: 2604209115755943123
+      pngwing.com 1_92: 748971048741332285
+      pngwing.com 1_93: 1651616969723406709
+      pngwing.com 1_94: -1581142355193787856
+      pngwing.com 1_95: 7181650382661911079
+      pngwing.com 1_96: 1333989754820728541
+      pngwing.com 1_97: -8405135381720084848
+      pngwing.com 1_98: -2833286745798910447
+      pngwing.com 1_99: -8847855889668093632
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
