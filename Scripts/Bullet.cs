@@ -1,0 +1,57 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Collider2D))]
+public class Bullet : MonoBehaviour
+{
+    private float speed = 10f;
+    private float direction = 1f;
+    private SpriteRenderer spriteRenderer;
+    private Rigidbody2D rb;
+
+    void Awake()
+    {
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        rb = GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            rb.gravityScale = 0f;
+            rb.freezeRotation = true;
+        }
+    }
+
+    public void Initialize(float dir, float spd, Sprite sprite = null)
+    {
+        direction = dir;
+        speed = spd;
+
+        if (sprite != null)
+        {
+            if (spriteRenderer == null)
+                spriteRenderer = gameObject.AddComponent<SpriteRenderer>();
+            spriteRenderer.sprite = sprite;
+        }
+
+        rb = GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            rb.linearVelocity = new Vector2(speed * direction, 0f);
+        }
+        else
+        {
+            // If no Rigidbody2D, move manually
+            StopAllCoroutines();
+            StartCoroutine(MoveWithoutRigidbody());
+        }
+
+        // Note: intentionally not auto-destroying the GameObject here.
+    }
+
+    System.Collections.IEnumerator MoveWithoutRigidbody()
+    {
+        while (true)
+        {
+            transform.position += new Vector3(speed * direction * Time.deltaTime, 0f, 0f);
+            yield return null;
+        }
+    }
+}

@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 6227556127250629166}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.66, y: 1.24, z: 9}
+  m_LocalPosition: {x: 0.4779778, y: -2.2681916, z: 9}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -125,7 +125,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.32270312, y: -0.3872429}
+  m_Offset: {x: -0.068617225, y: -0.12710738}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -135,5 +135,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 1
-  m_Size: {x: 3.6045938, y: 0.9755142}
+  m_Size: {x: 4.1127653, y: 1.4957852}
   m_EdgeRadius: 0

@@ -9,6 +9,8 @@ public float playerJumpForce = 20f;
 public float playerSpeed = 5f;
 public Sprite[] mySprites;
 private int index = 0;
+// Cuando `isAttacking` sea true, la animación de caminar se suspende.
+public bool isAttacking = false;
 
 private Rigidbody2D myrigidbody2D;
 private SpriteRenderer mySpriteRenderer;
@@ -20,31 +22,31 @@ private SpriteRenderer mySpriteRenderer;
         mySpriteRenderer = GetComponent<SpriteRenderer>();
         StartCoroutine(WalkRoutine());
     }
-
     // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             myrigidbody2D.linearVelocity = new Vector2(myrigidbody2D.linearVelocity.x, playerJumpForce);
         }
+
         myrigidbody2D.linearVelocity = new Vector2(playerSpeed, myrigidbody2D.linearVelocity.y);
-        /*if(Input.GetKeyDown(KeyCode.E))
-        {
-            Instantiate(Bullet, transform.position, Quaternion.identity);
-        }*/
     }
 
     IEnumerator WalkRoutine()
     {
         yield return new WaitForSeconds(0.05f);
-        mySpriteRenderer.sprite = mySprites[index];
-        index++;
-        if(index == 6)
+        if(!isAttacking)
         {
-            index = 0;
+            mySpriteRenderer.sprite = mySprites[index];
+            index++;
+            if(index >= mySprites.Length)
+            {
+                index = 0;
+            }
         }
         StartCoroutine(WalkRoutine());
     }
+    
     
 }
