@@ -6,6 +6,8 @@ public class PlayerAttack : MonoBehaviour
     public KeyCode attackKey = KeyCode.E;
     public Sprite[] attackSprites;
     public float attackFrameDelay = 0.05f;
+    public AudioClip attackSound;
+    public float attackSoundVolume = 1f;
 
     public GameObject bulletPrefab;
     public Transform attackSpawnPoint;
@@ -14,6 +16,7 @@ public class PlayerAttack : MonoBehaviour
 
     private SpriteRenderer spriteRenderer;
     private PlayerController playerController;
+    private AudioSource audioSource;
 
     void Start()
     {
@@ -22,6 +25,12 @@ public class PlayerAttack : MonoBehaviour
         if(playerController == null)
         {
             Debug.LogWarning("PlayerAttack: No PlayerController found on the same GameObject. isAttacking coordination will be skipped.");
+        }
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null)
+        {
+            audioSource = gameObject.AddComponent<AudioSource>();
+            audioSource.playOnAwake = false;
         }
     }
 
@@ -40,6 +49,11 @@ public class PlayerAttack : MonoBehaviour
 
         if (playerController != null)
             playerController.isAttacking = true;
+
+        if (audioSource != null && attackSound != null)
+        {
+            audioSource.PlayOneShot(attackSound, attackSoundVolume);
+        }
 
         for (int i = 0; i < attackSprites.Length; i++)
         {
